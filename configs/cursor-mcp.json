@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-wcag-eaa-suite": {
+      "url": "https://mcp.apify.com/?tools=YOUR_APIFY_USERNAME~wcag-eaa-auditor,YOUR_APIFY_USERNAME~regional-b2b-tender-extractor",
+      "headers": {
+        "Authorization": "Bearer ${env:APIFY_API_TOKEN}"
+      }
+    }
+  }
+}
