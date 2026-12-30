@@ -10,8 +10,8 @@ Powered by ultra-lean (256MB–512MB) Pay-Per-Event Apify Actors via **Apify's h
 
 | Tool Slug | Purpose | Memory | Unreachable URLs |
 | :--- | :--- | :--- | :--- |
-| `YOUR_APIFY_USERNAME~wcag-eaa-auditor` | Live WCAG 2.2 AA, EU EAA, overlay risk & VPAT 2.5 auditor | 256MB–512MB | **$0 (graceful `status: "unreachable"`)** |
-| `YOUR_APIFY_USERNAME~regional-b2b-tender-extractor` | Israel (HE) & EU/DACH (DE/EN) public tender & RFP extractor | 256MB | **$0 (graceful `status: "unreachable"`)** |
+| `vVW8sF3aWdg2K8iQq` | Live WCAG 2.2 AA, EU EAA, overlay risk & VPAT 2.5 auditor | 256MB–512MB | **$0 (graceful `status: "unreachable"`)** |
+| `yWMxOx1mvmCaevbBm` | Israel (HE) & EU/DACH (DE/EN) public tender & RFP extractor | 256MB | **$0 (graceful `status: "unreachable"`)** |
 
 ---
 

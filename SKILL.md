@@ -9,7 +9,7 @@ Use this skill whenever a user asks to audit a website, storefront, or SaaS app 
 
 ## Prerequisites
 
-Ensure the `apify-wcag-eaa-suite` MCP server is connected (`https://mcp.apify.com/?tools=YOUR_APIFY_USERNAME~wcag-eaa-auditor`).
+Ensure the `apify-wcag-eaa-suite` MCP server is connected (`https://mcp.apify.com/?tools=vVW8sF3aWdg2K8iQq`).
 
 ## Step-by-Step Workflow
 
